@@ -7,7 +7,7 @@ tags:
 <center>
 <font size="8">Automatic Pet Food Dispenser<br>
 <font size="5">Team 101<br>
-Submission: October, 30, 2026<br>
+Submission: December, 07, 2026<br>
 Fall 2026<br>
 <font size="4">Arizona State University<br>
 EGR 304<br>
