@@ -41,6 +41,11 @@
          <changefreq>daily</changefreq>
     </url>
     <url>
+         <loc>https://embedded-systems-design.github.io/EGR304TeamTemplate/09-Reflection/</loc>
+         <lastmod>2026-12-07</lastmod>
+         <changefreq>daily</changefreq>
+    </url>
+    <url>
          <loc>https://embedded-systems-design.github.io/EGR304TeamTemplate/Appendix/</loc>
          <lastmod>2026-12-07</lastmod>
          <changefreq>daily</changefreq>
@@ -62,11 +67,6 @@
     </url>
     <url>
          <loc>https://embedded-systems-design.github.io/EGR304TeamTemplate/Appendix/charts/</loc>
-         <lastmod>2026-12-07</lastmod>
-         <changefreq>daily</changefreq>
-    </url>
-    <url>
-         <loc>https://embedded-systems-design.github.io/EGR304TeamTemplate/Reflection/</loc>
          <lastmod>2026-12-07</lastmod>
          <changefreq>daily</changefreq>
     </url>
