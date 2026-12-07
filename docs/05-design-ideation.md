@@ -314,14 +314,43 @@ Examples include:
 
 Keeping these features available allows the team to incorporate additional ideas if the concepts are modified during the next stage.
 
-## Step Four
+## Step Four: Product Concept Visualization
 
-<img width="1312" height="1199" alt="ChatGPT Image Sep 25, 2026, 03_20_36 PM" src="https://github.com/user-attachments/assets/c64168a4-2df5-435b-8bc6-9bcf34922960" />
+The following concept drawings illustrate the three product concepts developed by combining the highest-ranked features identified during the brainstorming and ideation process. Each concept emphasizes a different approach to addressing the user needs and product requirements of the Automatic Pet Food Dispenser.
 
-<img width="1312" height="1199" alt="ChatGPT Image Sep 25, 2026, 03_33_00 PM" src="https://github.com/user-attachments/assets/0224c246-ba95-4640-928d-d702b8822b4e" />
+### Concept 1: Smart Precision Feeder
 
-<img width="1312" height="1199" alt="ChatGPT Image Sep 25, 2026, 03_42_09 PM" src="https://github.com/user-attachments/assets/a5ca1eda-ebc3-42eb-b4ad-55c0c7f57ca0" />
+<img width="1312" height="1199" alt="Smart Precision Feeder Concept" src="https://github.com/user-attachments/assets/c64168a4-2df5-435b-8bc6-9bcf34922960" />
 
+**Figure 01:** Smart Precision Feeder concept.
+
+The Smart Precision Feeder is designed to provide accurate portion control, programmable feeding schedules, and improved user interaction. The concept uses a food storage hopper and an electronically controlled dispensing mechanism to release food according to the user's programmed settings. A digital control interface allows the owner to adjust feeding times and portion sizes, while status indicators provide information about the operating condition of the dispenser.
+
+The concept also incorporates proposed features such as jam detection, automatic jam recovery, low food notifications, and nonvolatile memory. These features are intended to improve dispensing accuracy, reliability, and user convenience. The primary limitation of this concept is the increased hardware and software complexity associated with implementing advanced monitoring and control functions.
+
+---
+
+### Concept 2: Reliable Away from Home Feeder
+
+<img width="1312" height="1199" alt="Reliable Away from Home Feeder Concept" src="https://github.com/user-attachments/assets/0224c246-ba95-4640-928d-d702b8822b4e" />
+
+**Figure 02:** Reliable Away from Home Feeder concept.
+
+The Reliable Away from Home Feeder is designed to provide dependable automatic feeding when the pet owner is away for extended periods. The concept combines a large-capacity food hopper, a durable motor-driven dispensing mechanism, and an automatic feeding schedule. Food is stored within a protected container and released into the feeding bowl during scheduled dispensing cycles.
+
+The concept includes proposed backup power, reinforced mechanical components, low food detection, and anti-jam features to reduce the possibility of missed feeding cycles. A power-loss recovery system would help maintain operation during interruptions to the external power supply. The primary advantage of this concept is its emphasis on reliability and reduced owner intervention, although additional power-management and mechanical components would increase its complexity and cost.
+
+---
+
+### Concept 3: Pet-Friendly Modular Feeder
+
+<img width="1312" height="1199" alt="Pet-Friendly Modular Feeder Concept" src="https://github.com/user-attachments/assets/a5ca1eda-ebc3-42eb-b4ad-55c0c7f57ca0" />
+
+**Figure 03:** Pet-Friendly Modular Feeder concept.
+
+The Pet-Friendly Modular Feeder is designed to improve pet accessibility, product stability, cleaning, and routine maintenance. The concept uses a modular physical structure with a removable food hopper, an accessible feeding bowl, and replaceable dispensing components. An adjustable dispensing opening and interchangeable dispensing wheel would allow the mechanism to accommodate different food sizes.
+
+Additional proposed features include adjustable bowl height, nonslip surfaces, vibration dampeners, and a stable base to improve the pet's feeding experience. The modular construction would allow the owner to remove and clean individual components without requiring extensive disassembly. The primary advantage of this concept is its adaptability and ease of maintenance, although it places less emphasis on advanced electronic controls than the Smart Precision Feeder.
 
 ## Step 5: Ideation Process
 
@@ -336,3 +365,98 @@ The primary source used to generate the requirements was the Voice of the Custom
 After the initial brainstorm was completed, the features were sorted into five thematic groups: 1. Dispensing & Portion Control, 2. Scheduling & User Controls, 3. Storage, Food Protection & Capacity, 4. Reliability, Maintenance & Power, and 5. Pet Interaction, Stability & Physical Design. The features were grouped according to the primary function they served or the user need they addressed. This made it easier to identify patterns within the brainstorm and compare features that solved similar problems. The team then reviewed the features within each group and identified the ideas that were most important to the overall product. Ranking was based primarily on how directly each feature supported the main purpose of the automatic pet food dispenser, how much it addressed an important user need, and how much it could improve reliability, usability, safety, or the pet's experience. For example, features such as anti-jam mechanisms, portion control, programmable scheduling, backup power, large-capacity storage, and stable physical construction were identified as important because they directly affect the dispenser's ability to provide food reliably.
 
 The ranking process also provided an opportunity to combine existing ideas into new features. The anti-jam mechanism, jam detection sensor, and reverse motor were combined into an Automatic Jam Recovery System. Another example was the backup battery, nonvolatile memory, and automatic feeding schedule were combined into a Power-Loss Recovery System. These combinations allowed the team to develop new ideas from the strongest features identified during the discussion. The highest ranked and newly generated features were recombined into three different product concepts: the Smart Precision Feeder, the Reliable Away from Home Feeder, and the Pet Friendly Modular Feeder. Features that were not selected for one of the three concepts were retained separately rather than discarded so they could be reconsidered during future concept development.
+
+## Step 6: Final Design Selection and Development
+
+### Final Design Choice
+
+The final design of the Automatic Pet Food Dispenser combines selected features from the three original product concepts rather than implementing every feature from a single concept.
+
+The final design primarily emphasizes the electronic control and dispensing functionality of the Smart Precision Feeder while incorporating reliability considerations from the Reliable Away from Home Feeder.
+
+The team focused on developing an embedded system capable of processing sensor information, coordinating dispensing requests, controlling a DC gearmotor, and providing feedback through individual electronic subsystems.
+
+The selected design was divided into four individual electronic subsystems, allowing each team member to independently develop the hardware and firmware required for their assigned functionality.
+
+### Design Decision-Making Process
+
+The team evaluated the original product concepts based on the prioritized user needs, product requirements, component availability, technical feasibility, implementation complexity, estimated cost, and available development time.
+
+Rather than attempting to implement all 100 brainstormed features, the team focused on the features that directly supported the primary functionality of the Automatic Pet Food Dispenser.
+
+The selected design prioritized the following functions:
+
+- Automatic food dispensing.
+- Electronic motor control.
+- Sensor-based monitoring.
+- Manual activation and user input.
+- Subsystem communication.
+- Microcontroller-based decision-making.
+- Electrical power regulation.
+- Debugging and system status feedback.
+- Modular electronic subsystem development.
+
+The modular electronic architecture allowed individual team members to work on separate subsystems while establishing communication interfaces for team-level integration.
+
+This approach reduced the complexity of developing the complete system and allowed individual hardware and software functions to be designed and tested independently.
+
+### Comparison of Original Concepts and Final Design
+
+| Design Feature | Original Concept | Final Design Direction |
+|---|---|---|
+| Automatic dispensing | Smart Precision Feeder and Reliable Away from Home Feeder | Retained as a primary design objective |
+| Electronic motor control | Smart Precision Feeder | Retained in the motor-control subsystem |
+| Manual dispensing | Original brainstorming features | Retained in the motor-control design |
+| Sensor-based monitoring | Smart Precision Feeder | Retained through dedicated sensing hardware |
+| Portion control | Smart Precision Feeder | Investigated through sensing and motor-control functionality |
+| System status feedback | Smart Precision Feeder | Retained through electronic indicators |
+| Reliable operation | Reliable Away from Home Feeder | Considered during hardware and software development |
+| Modular architecture | Pet-Friendly Modular Feeder | Applied to the organization of electronic subsystems |
+| Backup battery | Reliable Away from Home Feeder | Not included in the final electronic prototype |
+| Automatic jam recovery | Smart Precision Feeder | Retained as a potential future improvement |
+| Advanced user interface | Smart Precision Feeder | Simplified for the prototype development scope |
+| Adjustable bowl height | Pet-Friendly Modular Feeder | Retained as a potential future mechanical feature |
+| Removable food hopper | Pet-Friendly Modular Feeder | Retained as a potential future mechanical feature |
+| Reinforced product enclosure | Reliable Away from Home Feeder | Retained as a potential future mechanical improvement |
+
+### Changes from Initial Ideation
+
+The initial ideation process explored a wide range of electronic, mechanical, and user-interface features that could be incorporated into a complete commercial Automatic Pet Food Dispenser.
+
+As the project progressed, the team narrowed the development scope to focus primarily on the embedded electronic system and the individual subsystems required to support automatic dispensing.
+
+Advanced features such as backup power, automatic jam recovery, adjustable physical structures, advanced programming interfaces, and specialized food storage mechanisms were not fully implemented in the final prototype.
+
+These changes allowed the team to prioritize electrical design, component selection, PCB manufacturing, embedded firmware development, and subsystem integration within the available semester timeline.
+
+During hardware development, additional challenges related to component compatibility, PCB assembly, electrical troubleshooting, and subsystem integration were identified. These challenges further demonstrated the importance of developing a reliable electronic foundation before implementing additional product features.
+
+### Final Hardware Prototype
+
+<img width="4032" height="3024" alt="IMG_3321" src="https://github.com/user-attachments/assets/24fca6f9-b07a-4c9a-a24e-655830f84191" />
+
+**Figure 04:** Final assembled electronic hardware prototype of the Automatic Pet Food Dispenser.
+
+The final electronic prototype consists of four individually designed printed circuit boards, PIC18F57Q43 Curiosity Nano microcontrollers, sensing components, a DC gearmotor, and interconnecting wiring.
+
+The prototype represents the physical implementation of the team's electronic subsystem designs. It provides a foundation for evaluating subsystem functionality, communication, and hardware integration.
+
+The final prototype differs from the original conceptual product drawings because the semester project focused primarily on embedded electronic system development rather than the complete mechanical enclosure and commercial product features.
+
+### Lessons from Design Development
+
+The development process demonstrated that generating a large number of potential product features is valuable during early ideation, but not every feature can be implemented within a single prototype development cycle.
+
+Prioritizing the most important user needs allowed the team to establish a manageable development scope and focus on the primary electronic functions of the product.
+
+The team also identified the importance of considering component availability, physical component dimensions, manufacturing limitations, firmware complexity, and hardware testing requirements when selecting a final design.
+
+Features that were not implemented remain valuable opportunities for future development of the Automatic Pet Food Dispenser.
+
+### Conclusion
+
+The final design was developed by combining relevant features from the original product concepts and adapting them to the technical requirements and practical limitations of the EGR 304 project.
+
+The ideation process provided a structured method for transforming user needs into potential product features, organizing and ranking those features, developing distinct product concepts, and establishing the direction of the final electronic prototype.
+
+The resulting design provides a foundation for future development of a more complete, reliable, and user-friendly Automatic Pet Food Dispenser.
