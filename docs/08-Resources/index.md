@@ -10,7 +10,7 @@ This page contains the supporting resources and technical documentation develope
 
 The following photograph shows the final assembled electronic hardware prototype developed by Team 101. The prototype consists of four individually designed printed circuit boards, microcontrollers, sensing components, a DC gearmotor, and interconnecting wiring.
 
-<!-- INSERT FINAL TEAM PHOTOGRAPH HERE -->
+<img width="4032" height="3024" alt="IMG_3321" src="https://github.com/user-attachments/assets/1bde5067-9a29-4413-998d-fcdd78f55497" />
 
 **Figure 01:** Final assembled electronic hardware prototype of the Automatic Pet Food Dispenser.
 
