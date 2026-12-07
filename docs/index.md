@@ -33,6 +33,17 @@ This report documents our engineering design process, including:
 
 Individual team member datasheets provide additional details about component selection, bills of materials, schematics, and power budgets.
 
+## Final Team Hardware Prototype
+
+<img width="4032" height="3024" alt="IMG_3321" src="https://github.com/user-attachments/assets/1bde5067-9a29-4413-998d-fcdd78f55497" />
+
+
+**Figure 01:** Final assembled electronic hardware prototype of Team 101's Automatic Pet Food Dispenser, showing the four individual printed circuit boards, microcontrollers, interconnecting wiring, DC gearmotor, and load cell.
+
+Each team member was responsible for designing, analyzing, manufacturing, assembling, programming, testing, and documenting an individual subsystem.
+
+The individual subsystems were brought together for team-level hardware integration and testing. The development process allowed the team to identify electrical, software, manufacturing, and communication challenges that could be addressed in future design revisions.
+
 
 ## Team Members Datasheet links
 
