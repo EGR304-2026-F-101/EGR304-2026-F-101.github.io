@@ -1,7 +1,8 @@
 ---
 title: Team Block Diagram
 ---
-<img width="2415" height="753" alt="Team 101 Block Diagram drawio (2)" src="https://github.com/user-attachments/assets/1db80245-2310-42f5-9635-8a28a4c35fc4" />
+
+<img width="1588" height="527" alt="Screenshot 2026-12-07 185515" src="https://github.com/user-attachments/assets/b83bf6ec-38e1-435c-a6c4-d39008d88a12" />
 
 
 [Link To Draw.io Block Diagram](https://app.diagrams.net/#G14ZWuSA-bnRdq_ga1og4SwhTMxMhh75kC#%7B"pageId"%3A"D7A3hRXi8sjnXgM3Vncy"%7D)
